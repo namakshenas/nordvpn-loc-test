@@ -47,10 +47,6 @@
 ,
   {"hostname":"ae74.nordvpn.com","ip":"146.70.238.147"}
 ,
-  {"hostname":"af5.nordvpn.com","ip":"187.40.233.1"}
-,
-  {"hostname":"af6.nordvpn.com","ip":"187.40.233.21"}
-,
   {"hostname":"af7.nordvpn.com","ip":"187.40.233.42"}
 ,
   {"hostname":"af8.nordvpn.com","ip":"187.40.233.53"}
@@ -193,26 +189,6 @@
 ,
   {"hostname":"al175.nordvpn.com","ip":"187.15.131.241"}
 ,
-  {"hostname":"al36.nordvpn.com","ip":"87.120.102.3"}
-,
-  {"hostname":"al37.nordvpn.com","ip":"87.120.102.19"}
-,
-  {"hostname":"al41.nordvpn.com","ip":"87.120.102.83"}
-,
-  {"hostname":"al45.nordvpn.com","ip":"87.120.102.195"}
-,
-  {"hostname":"al46.nordvpn.com","ip":"87.120.102.211"}
-,
-  {"hostname":"al73.nordvpn.com","ip":"87.120.102.35"}
-,
-  {"hostname":"al74.nordvpn.com","ip":"87.120.102.51"}
-,
-  {"hostname":"al75.nordvpn.com","ip":"87.120.102.67"}
-,
-  {"hostname":"am5.nordvpn.com","ip":"187.15.167.1"}
-,
-  {"hostname":"am6.nordvpn.com","ip":"187.15.167.3"}
-,
   {"hostname":"am7.nordvpn.com","ip":"187.15.167.45"}
 ,
   {"hostname":"am8.nordvpn.com","ip":"187.15.167.67"}
@@ -347,41 +323,7 @@
 ,
   {"hostname":"at186.nordvpn.com","ip":"187.15.157.3"}
 ,
-  {"hostname":"at187.nordvpn.com","ip":"187.15.157.17"}
-,
-  {"hostname":"at188.nordvpn.com","ip":"187.15.157.31"}
-,
-  {"hostname":"at189.nordvpn.com","ip":"187.15.157.45"}
-,
-  {"hostname":"at190.nordvpn.com","ip":"187.15.157.59"}
-,
-  {"hostname":"at191.nordvpn.com","ip":"187.15.157.73"}
-,
-  {"hostname":"at192.nordvpn.com","ip":"187.15.157.87"}
-,
-  {"hostname":"at193.nordvpn.com","ip":"187.15.157.100"}
-,
-  {"hostname":"at194.nordvpn.com","ip":"187.15.157.113"}
-,
-  {"hostname":"at195.nordvpn.com","ip":"187.15.157.131"}
-,
-  {"hostname":"at196.nordvpn.com","ip":"187.15.157.144"}
-,
-  {"hostname":"at197.nordvpn.com","ip":"187.15.157.170"}
-,
-  {"hostname":"at198.nordvpn.com","ip":"187.15.157.182"}
-,
-  {"hostname":"at199.nordvpn.com","ip":"187.15.157.194"}
-,
-  {"hostname":"at201.nordvpn.com","ip":"187.15.157.218"}
-,
-  {"hostname":"at202.nordvpn.com","ip":"187.15.157.230"}
-,
-  {"hostname":"at203.nordvpn.com","ip":"187.15.157.242"}
-,
   {"hostname":"at204.nordvpn.com","ip":"187.15.156.45"}
-,
-  {"hostname":"at205.nordvpn.com","ip":"187.15.157.157"}
 ,
   {"hostname":"at80.nordvpn.com","ip":"5.253.207.203"}
 ,
@@ -3021,12 +2963,6 @@
 ,
   {"hostname":"de1485.nordvpn.com","ip":"187.13.10.191"}
 ,
-  {"hostname":"de1486.nordvpn.com","ip":"187.13.10.197"}
-,
-  {"hostname":"de1487.nordvpn.com","ip":"187.13.10.235"}
-,
-  {"hostname":"de1488.nordvpn.com","ip":"187.13.10.241"}
-,
   {"hostname":"de1489.nordvpn.com","ip":"187.13.10.248"}
 ,
   {"hostname":"de1490.nordvpn.com","ip":"187.40.44.143"}
@@ -4881,21 +4817,13 @@
 ,
   {"hostname":"in191.nordvpn.com","ip":"187.13.246.2"}
 ,
-  {"hostname":"in192.nordvpn.com","ip":"187.13.246.3"}
-,
-  {"hostname":"in193.nordvpn.com","ip":"187.13.246.4"}
-,
   {"hostname":"in194.nordvpn.com","ip":"187.13.246.5"}
 ,
   {"hostname":"in195.nordvpn.com","ip":"187.13.246.6"}
 ,
-  {"hostname":"in196.nordvpn.com","ip":"187.13.246.7"}
-,
   {"hostname":"in197.nordvpn.com","ip":"187.13.246.8"}
 ,
   {"hostname":"in198.nordvpn.com","ip":"187.13.246.9"}
-,
-  {"hostname":"in199.nordvpn.com","ip":"187.13.246.10"}
 ,
   {"hostname":"in200.nordvpn.com","ip":"187.13.247.1"}
 ,
@@ -4922,14 +4850,6 @@
   {"hostname":"in211.nordvpn.com","ip":"187.13.247.219"}
 ,
   {"hostname":"in212.nordvpn.com","ip":"187.13.247.237"}
-,
-  {"hostname":"in213.nordvpn.com","ip":"187.13.248.1"}
-,
-  {"hostname":"in214.nordvpn.com","ip":"187.13.248.3"}
-,
-  {"hostname":"in215.nordvpn.com","ip":"187.13.248.5"}
-,
-  {"hostname":"in216.nordvpn.com","ip":"187.13.248.7"}
 ,
   {"hostname":"in217.nordvpn.com","ip":"187.13.248.9"}
 ,
@@ -7851,18 +7771,6 @@
 ,
   {"hostname":"th49.nordvpn.com","ip":"186.247.190.111"}
 ,
-  {"hostname":"th50.nordvpn.com","ip":"186.247.190.138"}
-,
-  {"hostname":"th51.nordvpn.com","ip":"186.247.190.160"}
-,
-  {"hostname":"th52.nordvpn.com","ip":"186.247.190.182"}
-,
-  {"hostname":"th53.nordvpn.com","ip":"186.247.190.204"}
-,
-  {"hostname":"th54.nordvpn.com","ip":"186.247.190.226"}
-,
-  {"hostname":"th55.nordvpn.com","ip":"186.247.190.239"}
-,
   {"hostname":"th56.nordvpn.com","ip":"186.247.190.12"}
 ,
   {"hostname":"th57.nordvpn.com","ip":"186.247.190.34"}
@@ -10525,44 +10433,6 @@
 ,
   {"hostname":"us11556.nordvpn.com","ip":"202.49.186.2"}
 ,
-  {"hostname":"us11557.nordvpn.com","ip":"202.49.186.14"}
-,
-  {"hostname":"us11558.nordvpn.com","ip":"202.49.186.26"}
-,
-  {"hostname":"us11559.nordvpn.com","ip":"202.49.186.38"}
-,
-  {"hostname":"us11560.nordvpn.com","ip":"202.49.186.50"}
-,
-  {"hostname":"us11561.nordvpn.com","ip":"202.49.186.62"}
-,
-  {"hostname":"us11562.nordvpn.com","ip":"202.49.186.74"}
-,
-  {"hostname":"us11563.nordvpn.com","ip":"202.49.186.86"}
-,
-  {"hostname":"us11564.nordvpn.com","ip":"202.49.186.98"}
-,
-  {"hostname":"us11565.nordvpn.com","ip":"202.49.186.110"}
-,
-  {"hostname":"us11566.nordvpn.com","ip":"202.49.186.122"}
-,
-  {"hostname":"us11567.nordvpn.com","ip":"202.49.186.134"}
-,
-  {"hostname":"us11568.nordvpn.com","ip":"202.49.186.146"}
-,
-  {"hostname":"us11569.nordvpn.com","ip":"202.49.186.158"}
-,
-  {"hostname":"us11570.nordvpn.com","ip":"202.49.186.170"}
-,
-  {"hostname":"us11571.nordvpn.com","ip":"202.49.186.182"}
-,
-  {"hostname":"us11572.nordvpn.com","ip":"202.49.186.194"}
-,
-  {"hostname":"us11573.nordvpn.com","ip":"202.49.186.206"}
-,
-  {"hostname":"us11574.nordvpn.com","ip":"202.49.186.218"}
-,
-  {"hostname":"us11575.nordvpn.com","ip":"202.49.186.230"}
-,
   {"hostname":"us11576.nordvpn.com","ip":"62.106.78.2"}
 ,
   {"hostname":"us11577.nordvpn.com","ip":"62.106.78.4"}
@@ -10611,25 +10481,7 @@
 ,
   {"hostname":"us11619.nordvpn.com","ip":"169.150.232.183"}
 ,
-  {"hostname":"us11640.nordvpn.com","ip":"45.144.114.2"}
-,
-  {"hostname":"us11641.nordvpn.com","ip":"45.144.114.4"}
-,
   {"hostname":"us11642.nordvpn.com","ip":"45.144.114.6"}
-,
-  {"hostname":"us11643.nordvpn.com","ip":"45.144.114.8"}
-,
-  {"hostname":"us11644.nordvpn.com","ip":"45.144.114.10"}
-,
-  {"hostname":"us11645.nordvpn.com","ip":"45.144.114.12"}
-,
-  {"hostname":"us11646.nordvpn.com","ip":"45.144.114.14"}
-,
-  {"hostname":"us11647.nordvpn.com","ip":"45.144.114.16"}
-,
-  {"hostname":"us11648.nordvpn.com","ip":"45.144.114.18"}
-,
-  {"hostname":"us11649.nordvpn.com","ip":"45.144.114.20"}
 ,
   {"hostname":"us11650.nordvpn.com","ip":"45.144.114.22"}
 ,
@@ -11313,12 +11165,6 @@
 ,
   {"hostname":"us12497.nordvpn.com","ip":"216.203.38.22"}
 ,
-  {"hostname":"us12498.nordvpn.com","ip":"216.203.38.32"}
-,
-  {"hostname":"us12499.nordvpn.com","ip":"216.203.38.42"}
-,
-  {"hostname":"us12500.nordvpn.com","ip":"216.203.38.52"}
-,
   {"hostname":"us12501.nordvpn.com","ip":"216.203.56.2"}
 ,
   {"hostname":"us12502.nordvpn.com","ip":"216.203.56.12"}
@@ -11344,12 +11190,6 @@
   {"hostname":"us12512.nordvpn.com","ip":"209.46.39.12"}
 ,
   {"hostname":"us12513.nordvpn.com","ip":"209.46.39.22"}
-,
-  {"hostname":"us12514.nordvpn.com","ip":"209.46.39.32"}
-,
-  {"hostname":"us12515.nordvpn.com","ip":"209.46.39.42"}
-,
-  {"hostname":"us12516.nordvpn.com","ip":"209.46.39.52"}
 ,
   {"hostname":"us12517.nordvpn.com","ip":"216.245.152.2"}
 ,
@@ -11405,24 +11245,6 @@
 ,
   {"hostname":"us12563.nordvpn.com","ip":"173.252.160.42"}
 ,
-  {"hostname":"us12564.nordvpn.com","ip":"173.252.160.52"}
-,
-  {"hostname":"us12565.nordvpn.com","ip":"173.252.160.62"}
-,
-  {"hostname":"us12566.nordvpn.com","ip":"173.252.160.72"}
-,
-  {"hostname":"us12567.nordvpn.com","ip":"173.252.160.82"}
-,
-  {"hostname":"us12568.nordvpn.com","ip":"173.252.160.92"}
-,
-  {"hostname":"us12569.nordvpn.com","ip":"173.252.160.102"}
-,
-  {"hostname":"us12570.nordvpn.com","ip":"173.252.160.112"}
-,
-  {"hostname":"us12571.nordvpn.com","ip":"173.252.160.122"}
-,
-  {"hostname":"us12572.nordvpn.com","ip":"173.252.160.132"}
-,
   {"hostname":"us12573.nordvpn.com","ip":"173.252.145.2"}
 ,
   {"hostname":"us12574.nordvpn.com","ip":"173.252.145.12"}
@@ -11469,25 +11291,9 @@
 ,
   {"hostname":"us12595.nordvpn.com","ip":"216.183.105.62"}
 ,
-  {"hostname":"us12596.nordvpn.com","ip":"216.183.105.72"}
-,
-  {"hostname":"us12597.nordvpn.com","ip":"216.183.105.82"}
-,
-  {"hostname":"us12598.nordvpn.com","ip":"216.183.105.92"}
-,
-  {"hostname":"us12599.nordvpn.com","ip":"216.183.105.102"}
-,
-  {"hostname":"us12600.nordvpn.com","ip":"216.183.105.112"}
-,
   {"hostname":"us12601.nordvpn.com","ip":"216.183.109.2"}
 ,
   {"hostname":"us12602.nordvpn.com","ip":"216.183.109.12"}
-,
-  {"hostname":"us12603.nordvpn.com","ip":"216.183.109.22"}
-,
-  {"hostname":"us12604.nordvpn.com","ip":"216.183.109.32"}
-,
-  {"hostname":"us12605.nordvpn.com","ip":"216.183.109.42"}
 ,
   {"hostname":"us12606.nordvpn.com","ip":"216.183.115.2"}
 ,
@@ -11505,27 +11311,9 @@
 ,
   {"hostname":"us12613.nordvpn.com","ip":"216.183.115.72"}
 ,
-  {"hostname":"us12614.nordvpn.com","ip":"216.183.115.82"}
-,
-  {"hostname":"us12615.nordvpn.com","ip":"216.183.115.92"}
-,
-  {"hostname":"us12616.nordvpn.com","ip":"216.183.115.102"}
-,
-  {"hostname":"us12617.nordvpn.com","ip":"216.183.115.112"}
-,
-  {"hostname":"us12618.nordvpn.com","ip":"216.183.115.122"}
-,
-  {"hostname":"us12619.nordvpn.com","ip":"216.183.115.132"}
-,
   {"hostname":"us12620.nordvpn.com","ip":"216.183.123.2"}
 ,
   {"hostname":"us12621.nordvpn.com","ip":"216.183.123.12"}
-,
-  {"hostname":"us12622.nordvpn.com","ip":"216.183.123.22"}
-,
-  {"hostname":"us12623.nordvpn.com","ip":"216.183.123.32"}
-,
-  {"hostname":"us12624.nordvpn.com","ip":"216.183.123.42"}
 ,
   {"hostname":"us12625.nordvpn.com","ip":"84.233.199.216"}
 ,
@@ -11540,10 +11328,6 @@
   {"hostname":"us12630.nordvpn.com","ip":"216.203.13.42"}
 ,
   {"hostname":"us12631.nordvpn.com","ip":"216.203.13.52"}
-,
-  {"hostname":"us12632.nordvpn.com","ip":"216.203.13.62"}
-,
-  {"hostname":"us12633.nordvpn.com","ip":"216.203.13.72"}
 ,
   {"hostname":"us12634.nordvpn.com","ip":"173.252.166.2"}
 ,
@@ -11562,10 +11346,6 @@
   {"hostname":"us12660.nordvpn.com","ip":"66.45.113.12"}
 ,
   {"hostname":"us12661.nordvpn.com","ip":"66.45.113.22"}
-,
-  {"hostname":"us12662.nordvpn.com","ip":"66.45.113.32"}
-,
-  {"hostname":"us12663.nordvpn.com","ip":"66.45.113.42"}
 ,
   {"hostname":"us12664.nordvpn.com","ip":"65.79.176.2"}
 ,
@@ -11593,26 +11373,6 @@
 ,
   {"hostname":"us12679.nordvpn.com","ip":"66.179.142.32"}
 ,
-  {"hostname":"us12680.nordvpn.com","ip":"66.179.142.42"}
-,
-  {"hostname":"us12681.nordvpn.com","ip":"66.179.142.52"}
-,
-  {"hostname":"us12682.nordvpn.com","ip":"66.179.142.62"}
-,
-  {"hostname":"us12683.nordvpn.com","ip":"66.179.142.72"}
-,
-  {"hostname":"us12684.nordvpn.com","ip":"66.179.142.82"}
-,
-  {"hostname":"us12685.nordvpn.com","ip":"66.179.142.92"}
-,
-  {"hostname":"us12686.nordvpn.com","ip":"66.179.142.102"}
-,
-  {"hostname":"us12687.nordvpn.com","ip":"66.179.142.112"}
-,
-  {"hostname":"us12688.nordvpn.com","ip":"66.179.142.122"}
-,
-  {"hostname":"us12689.nordvpn.com","ip":"66.179.142.132"}
-,
   {"hostname":"us12690.nordvpn.com","ip":"79.127.147.247"}
 ,
   {"hostname":"us12691.nordvpn.com","ip":"79.127.147.249"}
@@ -11636,16 +11396,6 @@
   {"hostname":"us12700.nordvpn.com","ip":"66.179.156.82"}
 ,
   {"hostname":"us12701.nordvpn.com","ip":"66.179.156.92"}
-,
-  {"hostname":"us12702.nordvpn.com","ip":"66.179.156.102"}
-,
-  {"hostname":"us12703.nordvpn.com","ip":"66.179.156.112"}
-,
-  {"hostname":"us12704.nordvpn.com","ip":"66.179.156.122"}
-,
-  {"hostname":"us12705.nordvpn.com","ip":"66.179.156.132"}
-,
-  {"hostname":"us12706.nordvpn.com","ip":"66.179.156.142"}
 ,
   {"hostname":"us12707.nordvpn.com","ip":"84.20.26.140"}
 ,
@@ -13055,8 +12805,6 @@
 ,
   {"hostname":"us13507.nordvpn.com","ip":"187.14.234.236"}
 ,
-  {"hostname":"us13508.nordvpn.com","ip":"186.247.180.2"}
-,
   {"hostname":"us13509.nordvpn.com","ip":"186.247.180.17"}
 ,
   {"hostname":"us13510.nordvpn.com","ip":"186.247.180.32"}
@@ -14099,14 +13847,6 @@
 ,
   {"hostname":"us14190.nordvpn.com","ip":"187.13.210.48"}
 ,
-  {"hostname":"us14191.nordvpn.com","ip":"187.40.244.2"}
-,
-  {"hostname":"us14192.nordvpn.com","ip":"187.40.244.4"}
-,
-  {"hostname":"us14193.nordvpn.com","ip":"187.40.244.6"}
-,
-  {"hostname":"us14194.nordvpn.com","ip":"187.40.244.8"}
-,
   {"hostname":"us14195.nordvpn.com","ip":"187.40.244.42"}
 ,
   {"hostname":"us14196.nordvpn.com","ip":"187.40.244.44"}
@@ -14118,10 +13858,6 @@
   {"hostname":"us14199.nordvpn.com","ip":"187.14.226.22"}
 ,
   {"hostname":"us14200.nordvpn.com","ip":"187.14.226.32"}
-,
-  {"hostname":"us14201.nordvpn.com","ip":"187.14.226.42"}
-,
-  {"hostname":"us14202.nordvpn.com","ip":"187.14.226.52"}
 ,
   {"hostname":"us14203.nordvpn.com","ip":"187.13.251.2"}
 ,
@@ -14255,8 +13991,6 @@
 ,
   {"hostname":"us14307.nordvpn.com","ip":"187.15.165.42"}
 ,
-  {"hostname":"us14308.nordvpn.com","ip":"187.15.165.52"}
-,
   {"hostname":"us14309.nordvpn.com","ip":"187.15.145.2"}
 ,
   {"hostname":"us14310.nordvpn.com","ip":"187.15.145.12"}
@@ -14312,16 +14046,6 @@
   {"hostname":"us14335.nordvpn.com","ip":"187.15.145.82"}
 ,
   {"hostname":"us14336.nordvpn.com","ip":"187.15.145.92"}
-,
-  {"hostname":"us14337.nordvpn.com","ip":"187.14.229.2"}
-,
-  {"hostname":"us14338.nordvpn.com","ip":"187.14.229.11"}
-,
-  {"hostname":"us14339.nordvpn.com","ip":"187.14.229.20"}
-,
-  {"hostname":"us14340.nordvpn.com","ip":"187.14.229.29"}
-,
-  {"hostname":"us14341.nordvpn.com","ip":"187.14.229.38"}
 ,
   {"hostname":"us14342.nordvpn.com","ip":"187.14.229.47"}
 ,
@@ -14599,91 +14323,9 @@
 ,
   {"hostname":"us8029.nordvpn.com","ip":"92.119.17.6"}
 ,
-  {"hostname":"us8030.nordvpn.com","ip":"92.119.17.9"}
-,
-  {"hostname":"us8031.nordvpn.com","ip":"92.119.17.12"}
-,
-  {"hostname":"us8032.nordvpn.com","ip":"92.119.17.15"}
-,
-  {"hostname":"us8033.nordvpn.com","ip":"92.119.17.18"}
-,
-  {"hostname":"us8034.nordvpn.com","ip":"92.119.17.21"}
-,
-  {"hostname":"us8035.nordvpn.com","ip":"92.119.17.24"}
-,
-  {"hostname":"us8036.nordvpn.com","ip":"92.119.17.27"}
-,
-  {"hostname":"us8037.nordvpn.com","ip":"92.119.17.30"}
-,
-  {"hostname":"us8038.nordvpn.com","ip":"92.119.17.33"}
-,
-  {"hostname":"us8039.nordvpn.com","ip":"92.119.17.36"}
-,
-  {"hostname":"us8040.nordvpn.com","ip":"92.119.17.39"}
-,
-  {"hostname":"us8041.nordvpn.com","ip":"92.119.17.42"}
-,
-  {"hostname":"us8042.nordvpn.com","ip":"92.119.17.45"}
-,
-  {"hostname":"us8043.nordvpn.com","ip":"92.119.17.48"}
-,
-  {"hostname":"us8044.nordvpn.com","ip":"92.119.17.51"}
-,
-  {"hostname":"us8045.nordvpn.com","ip":"92.119.17.54"}
-,
-  {"hostname":"us8046.nordvpn.com","ip":"92.119.17.57"}
-,
-  {"hostname":"us8047.nordvpn.com","ip":"92.119.17.60"}
-,
-  {"hostname":"us8048.nordvpn.com","ip":"92.119.17.63"}
-,
-  {"hostname":"us8049.nordvpn.com","ip":"92.119.17.66"}
-,
-  {"hostname":"us8050.nordvpn.com","ip":"92.119.17.69"}
-,
-  {"hostname":"us8051.nordvpn.com","ip":"92.119.17.72"}
-,
-  {"hostname":"us8052.nordvpn.com","ip":"92.119.17.75"}
-,
-  {"hostname":"us8053.nordvpn.com","ip":"92.119.17.78"}
-,
-  {"hostname":"us8054.nordvpn.com","ip":"92.119.17.81"}
-,
-  {"hostname":"us8055.nordvpn.com","ip":"92.119.17.84"}
-,
-  {"hostname":"us8056.nordvpn.com","ip":"92.119.17.87"}
-,
-  {"hostname":"us8057.nordvpn.com","ip":"92.119.17.90"}
-,
   {"hostname":"us8133.nordvpn.com","ip":"194.110.112.179"}
 ,
   {"hostname":"us8134.nordvpn.com","ip":"194.110.112.187"}
-,
-  {"hostname":"us8195.nordvpn.com","ip":"92.119.17.93"}
-,
-  {"hostname":"us8196.nordvpn.com","ip":"92.119.17.96"}
-,
-  {"hostname":"us8197.nordvpn.com","ip":"92.119.17.99"}
-,
-  {"hostname":"us8198.nordvpn.com","ip":"92.119.17.102"}
-,
-  {"hostname":"us8199.nordvpn.com","ip":"92.119.17.105"}
-,
-  {"hostname":"us8200.nordvpn.com","ip":"92.119.17.108"}
-,
-  {"hostname":"us8201.nordvpn.com","ip":"92.119.17.111"}
-,
-  {"hostname":"us8202.nordvpn.com","ip":"92.119.17.114"}
-,
-  {"hostname":"us8203.nordvpn.com","ip":"92.119.17.117"}
-,
-  {"hostname":"us8204.nordvpn.com","ip":"92.119.17.120"}
-,
-  {"hostname":"us8205.nordvpn.com","ip":"92.119.17.123"}
-,
-  {"hostname":"us8206.nordvpn.com","ip":"92.119.17.126"}
-,
-  {"hostname":"us8207.nordvpn.com","ip":"92.119.17.129"}
 ,
   {"hostname":"us8208.nordvpn.com","ip":"92.119.17.132"}
 ,
@@ -14949,8 +14591,6 @@
 ,
   {"hostname":"us9182.nordvpn.com","ip":"2.56.190.248"}
 ,
-  {"hostname":"us9523.nordvpn.com","ip":"217.114.38.114"}
-,
   {"hostname":"us9541.nordvpn.com","ip":"45.86.210.2"}
 ,
   {"hostname":"us9542.nordvpn.com","ip":"45.86.210.4"}
@@ -14998,22 +14638,6 @@
   {"hostname":"us9563.nordvpn.com","ip":"45.86.210.46"}
 ,
   {"hostname":"us9564.nordvpn.com","ip":"45.86.210.48"}
-,
-  {"hostname":"us9565.nordvpn.com","ip":"92.119.19.130"}
-,
-  {"hostname":"us9566.nordvpn.com","ip":"92.119.19.132"}
-,
-  {"hostname":"us9567.nordvpn.com","ip":"92.119.19.134"}
-,
-  {"hostname":"us9568.nordvpn.com","ip":"92.119.19.136"}
-,
-  {"hostname":"us9569.nordvpn.com","ip":"92.119.19.138"}
-,
-  {"hostname":"us9570.nordvpn.com","ip":"92.119.19.140"}
-,
-  {"hostname":"us9571.nordvpn.com","ip":"92.119.19.142"}
-,
-  {"hostname":"us9572.nordvpn.com","ip":"92.119.19.144"}
 ,
   {"hostname":"us9898.nordvpn.com","ip":"2.56.191.2"}
 ,
