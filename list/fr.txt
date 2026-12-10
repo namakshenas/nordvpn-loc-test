@@ -24,6 +24,7 @@ fr1130.nordvpn.com
 fr1131.nordvpn.com
 fr1132.nordvpn.com
 fr1133.nordvpn.com
+fr1134.nordvpn.com
 fr1135.nordvpn.com
 fr1136.nordvpn.com
 fr1137.nordvpn.com
@@ -106,6 +107,7 @@ fr1260.nordvpn.com
 fr1261.nordvpn.com
 fr1262.nordvpn.com
 fr1263.nordvpn.com
+fr1264.nordvpn.com
 fr1265.nordvpn.com
 fr1266.nordvpn.com
 fr1267.nordvpn.com
@@ -120,6 +122,7 @@ fr1275.nordvpn.com
 fr1276.nordvpn.com
 fr1277.nordvpn.com
 fr1278.nordvpn.com
+fr1279.nordvpn.com
 fr1280.nordvpn.com
 fr1281.nordvpn.com
 fr1282.nordvpn.com

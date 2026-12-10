@@ -45,6 +45,7 @@ nl1230.nordvpn.com
 nl1252.nordvpn.com
 nl1254.nordvpn.com
 nl1255.nordvpn.com
+nl1256.nordvpn.com
 nl1257.nordvpn.com
 nl1258.nordvpn.com
 nl1259.nordvpn.com
@@ -93,6 +94,7 @@ nl1304.nordvpn.com
 nl1305.nordvpn.com
 nl1306.nordvpn.com
 nl1307.nordvpn.com
+nl1308.nordvpn.com
 nl815.nordvpn.com
 nl816.nordvpn.com
 nl817.nordvpn.com
