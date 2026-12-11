@@ -131,6 +131,14 @@ au1171.nordvpn.com
 au1172.nordvpn.com
 au1173.nordvpn.com
 au1174.nordvpn.com
+au1850.nordvpn.com
+au1851.nordvpn.com
+au1852.nordvpn.com
+au1853.nordvpn.com
+au1854.nordvpn.com
+au1855.nordvpn.com
+au1856.nordvpn.com
+au1857.nordvpn.com
 au734.nordvpn.com
 au735.nordvpn.com
 au736.nordvpn.com
