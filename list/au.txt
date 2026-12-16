@@ -175,6 +175,7 @@ au977.nordvpn.com
 au978.nordvpn.com
 au979.nordvpn.com
 au981.nordvpn.com
+au982.nordvpn.com
 au983.nordvpn.com
 au984.nordvpn.com
 au985.nordvpn.com
