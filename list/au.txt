@@ -144,6 +144,7 @@ au735.nordvpn.com
 au736.nordvpn.com
 au737.nordvpn.com
 au738.nordvpn.com
+au739.nordvpn.com
 au740.nordvpn.com
 au741.nordvpn.com
 au742.nordvpn.com
