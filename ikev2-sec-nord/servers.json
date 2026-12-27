@@ -4489,6 +4489,10 @@
 ,
   {"hostname":"fr999.nordvpn.com","ip":"149.88.28.81"}
 ,
+  {"hostname":"ga1.nordvpn.com","ip":"187.15.166.1"}
+,
+  {"hostname":"ga2.nordvpn.com","ip":"187.15.166.23"}
+,
   {"hostname":"gd1.nordvpn.com","ip":"187.15.127.1"}
 ,
   {"hostname":"gd2.nordvpn.com","ip":"187.15.127.23"}
@@ -4976,6 +4980,20 @@
   {"hostname":"ie265.nordvpn.com","ip":"187.40.37.93"}
 ,
   {"hostname":"ie266.nordvpn.com","ip":"187.40.36.102"}
+,
+  {"hostname":"ie267.nordvpn.com","ip":"187.40.36.36"}
+,
+  {"hostname":"ie268.nordvpn.com","ip":"187.40.36.73"}
+,
+  {"hostname":"ie269.nordvpn.com","ip":"187.40.36.110"}
+,
+  {"hostname":"ie270.nordvpn.com","ip":"187.40.36.131"}
+,
+  {"hostname":"ie271.nordvpn.com","ip":"187.40.36.160"}
+,
+  {"hostname":"ie272.nordvpn.com","ip":"187.40.36.190"}
+,
+  {"hostname":"ie273.nordvpn.com","ip":"187.40.36.221"}
 ,
   {"hostname":"ie83.nordvpn.com","ip":"84.247.48.83"}
 ,
